@@ -257,3 +257,34 @@
 
 
 
+# num = int(input("Enter number: "))
+
+# i = 1
+# sum = 0
+
+# while i < num:
+#     if num % i == 0:
+#         sum += i
+
+#     i += 1
+
+# if sum == num and num > 0:
+#     print("Perfect Number")
+# else:
+#     print("Not Perfect Number")
+
+
+
+
+
+# n = int(input("Enter a number: "))
+
+# a = 0
+# b = 1
+
+# for i in range(n):
+#     print(a, end=" ")
+
+#     c = a + b
+#     a = b
+#     b = c
